@@ -6,8 +6,8 @@ used as part of a trading card sorting system.
 
 ### Image References
 All Magic: the Gathering card images were taken from 
-`scryfall.com` database and all Yu-Gi-Oh! card images
-were taken from `yugioh.fandom.com`.
+[`scryfall.com`](https://scryfall.com/) database and all Yu-Gi-Oh! card images
+were taken from [`yugioh.fandom.com`](https://yugioh.fandom.com/wiki/Yu-Gi-Oh!_Wiki).
 
 ### Model Weights
 Unfortunately the model weights were too large to
