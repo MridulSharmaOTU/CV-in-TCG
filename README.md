@@ -20,3 +20,5 @@ https://drive.google.com/file/d/1n2YkAPolGRvEkpMCAVRf5mBHtJQTmtyT/view?usp=shari
 [Report](https://github.com/MridulSharmaOTU/CV-in-TCG/blob/main/The%20World%20of%20Artificial%20Intelligence%20-%20Current%20State%20of%20Computer%20Vision.pdf)
 
 Example Usage: https://github.com/user-attachments/assets/59b69c46-a19c-4d90-8e28-ae815fd9c3c6
+
+Full presentation: https://github.com/user-attachments/assets/b338c648-410d-4952-ab74-b7b3ef07a80b
